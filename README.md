@@ -1,3 +1,5 @@
+
+
 # 清华社英语在线
 
 ## 项目概述
@@ -102,7 +104,7 @@ const inputDelay = 500;         // 输入之后的等待时间
 let user_config = {
     'autodo': [                 // 启用的自动化功能
         'auto_tiankong',        // 填空题
-        'auto_luyin',           // 录音题
+        'auto_lytk',           // 录音题
         'auto_danxuan',         // 单选题
         'auto_drag',            // 拖拽题
         'auto_video',           // 视频题
